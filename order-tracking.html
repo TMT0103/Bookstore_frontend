@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theo dõi đơn hàng - Book Store Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Book Store</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="cart.html">Giỏ hàng</a></li>
+                <li><a href="order-tracking.html">Theo dõi đơn hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="order-tracking">
+        <h2>Theo dõi đơn hàng</h2>
+        <div class="tracking-form">
+            <input type="text" id="order-id" placeholder="Nhập mã đơn hàng...">
+            <button id="track-order">Kiểm tra</button>
+        </div>
+        <div id="order-details"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Book Store Online. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

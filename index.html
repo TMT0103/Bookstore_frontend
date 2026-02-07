@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng sách online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Book Store</h1>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Tìm kiếm sách...">
+            <button id="search-button"><i class="fas fa-search"></i></button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="#categories">Danh mục</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a></li>
+                <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Theo dõi đơn hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="featured-books">
+            <h2>Sách nổi bật</h2>
+            <div class="book-grid">
+                <div class="book-card">
+                    <img src="bookimg/co-hai-con-meo-ngoi-ben-cua-so.jpg" alt="Có hai con mèo ngồi bên cửa sổ">
+                    <h3>Có hai con mèo ngồi bên cửa sổ</h3>
+                    
+                    <p class="author">Nguyễn Nhật Ánh</p>
+                    <p class="price">86.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+                
+                <div class="book-card">
+                    <img src="bookimg/hieu-sach-tren-dao.jpg" alt="Hiệu sách trên đảo">
+                    <h3>Hiệu sách trên đảo</h3>
+                    <p class="author">Gabrielle Zevin</p>
+                    <p class="price">69.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="book-card">
+                    <img src="bookimg/trai-hoa-vang.jpeg" alt="Trại hoa vàng">
+                    <h3>Trại hoa vàng</h3>
+                    <p class="author">Nguyễn Nhật Ánh</p>
+                    <p class="price">75.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="book-card">
+                    <img src="bookimg/su-im-lang-cua-bay-cuu.jpeg" alt="Sự im lặng của bầy cừu">
+                    <h3>Sự im lặng của bầy cừu</h3>
+                    <p class="author">Thomas Harris</p>
+                    <p class="price">90.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="book-card">
+                    <img src="bookimg/toi-thay-hoa-vang-tren-co-xanh.jpg" alt="Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+                    <h3>Tôi Thấy Hoa Vàng Trên Cỏ Xanh</h3>
+                    <p class="author">Nguyễn Nhật Ánh</p>
+                    <p class="price">82.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+
+                <div class="book-card">
+                    <img src="bookimg/ra-bo-suoi-ngam-hoa-hong.jpg" alt="Ra bờ suối ngắm hoa hồng">
+                    <h3>Ra bờ suối ngắm hoa hồng</h3>
+                    <p class="author">Jeffrey Archer</p>
+                    <p class="price">150.000đ</p>
+                    <button class="add-to-cart">Thêm vào giỏ</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="add-to-cart-modal" class="modal">
+        <div class="modal-content">
+            <h2>Thêm vào giỏ hàng thành công! <i class="fas fa-check-circle"></i></h2>
+            <p>Sản phẩm đã được thêm vào giỏ hàng của bạn.</p>
+            <div class="modal-buttons">
+                <button id="continue-shopping">Tiếp tục mua sắm</button>
+                <a href="cart.html" class="view-cart">Xem giỏ hàng</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Book Store Online. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

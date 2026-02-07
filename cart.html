@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Book Store Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <!-- Header giống index.html -->
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Giỏ hàng</a></li>
+            <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Theo dõi đơn hàng</a></li>
+        </ul>
+    </nav>
+
+    <main class="cart-page">
+        <h2>Giỏ hàng của bạn</h2>
+        <div class="cart-items">
+            <!-- Cart items will be inserted here by JavaScript -->
+        </div>
+        <div class="cart-summary">
+            <h3>Tổng cộng: <span class="total">0đ</span></h3>
+            <div class="cart-buttons">
+                <a href="index.html" class="back-button">Quay lại</a>
+                <button class="checkout">Thanh toán</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Thông tin thanh toán</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>Họ và tên:</label>
+                    <input type="text" name="fullname" required>
+                </div>
+                <div class="form-group">
+                    <label>Số điện thoại:</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Địa chỉ nhận hàng:</label>
+                    <textarea name="address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Phương thức thanh toán:</label>
+                    <select name="payment" required>
+                        <option value="">Chọn phương thức thanh toán</option>
+                        <option value="cash">Tiền mặt khi nhận hàng</option>
+                        <option value="transfer">Chuyển khoản ngân hàng</option>
+                    </select>
+                </div>
+                <div id="bank-info" class="form-group" style="display: none;">
+                    <p>Thông tin chuyển khoản:</p>
+                    <div class="form-group">
+                        <label>Tên ngân hàng:</label>
+                        <input type="text" name="bank_name" id="bank_name">
+                    </div>
+                    <div class="form-group">
+                        <label>Số tài khoản:</label>
+                        <input type="text" name="bank_account" id="bank_account">
+                    </div>
+                    <div class="form-group">
+                        <label>Chủ tài khoản:</label>
+                        <input type="text" name="account_holder" id="account_holder">
+                    </div>
+                </div>
+                <button type="submit" class="submit-order">Đặt hàng</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <h2>Đặt hàng thành công! <i class="fas fa-check-circle"></i></h2>
+            <p>Cảm ơn bạn đã mua hàng.</p>
+            <p>Chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất.</p>
+            <button id="ok-button">OK</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Book Store Online. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
